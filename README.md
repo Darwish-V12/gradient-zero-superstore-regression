@@ -132,7 +132,7 @@ gradient-zero-superstore-regression/
 ## 🚀 Getting started
 
 ```bash
-git clone https://github.com/<your-username>/gradient-zero-superstore-regression.git
+git clone https://github.com/Darwish-V12/gradient-zero-superstore-regression.git
 cd gradient-zero-superstore-regression
 pip install -r requirements.txt
 jupyter notebook Gradient_Zero_Superstore_Regression.ipynb
